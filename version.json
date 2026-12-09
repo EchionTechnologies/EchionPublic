@@ -1,7 +1,7 @@
 {
-  "version": "0.16.74",
-  "updated": "2026-12-09T10:43:20Z",
+  "version": "0.16.75",
+  "updated": "2026-12-09T10:55:43Z",
   "source": "EchionTechnologies/cyclepy",
-  "commit": "e09f92fbc79231c537f84d2235dbfd091f2caedc",
+  "commit": "a6615aee5d04c46edc1d6f870a87ed042cbc3e1a",
   "tag": "main"
 }
